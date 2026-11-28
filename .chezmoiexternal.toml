@@ -1,0 +1,12 @@
+# oh-my-zsh itself is installed by new-mac-setup's bootstrap.sh, which must run
+# before chezmoi apply: the installer refuses to run if ~/.oh-my-zsh already exists.
+
+[".oh-my-zsh/custom/plugins/fzf-tab"]
+    type = "git-repo"
+    url = "https://github.com/Aloxaf/fzf-tab.git"
+    refreshPeriod = "168h"
+
+[".oh-my-zsh/custom/plugins/zsh-autosuggestions"]
+    type = "git-repo"
+    url = "https://github.com/zsh-users/zsh-autosuggestions.git"
+    refreshPeriod = "168h"
