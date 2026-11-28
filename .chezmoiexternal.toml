@@ -1,12 +1,19 @@
 # oh-my-zsh itself is installed by new-mac-setup's bootstrap.sh, which must run
 # before chezmoi apply: the installer refuses to run if ~/.oh-my-zsh already exists.
+#
+# The plugins are archives, not git repos: dot_gitconfig rewrites GitHub HTTPS URLs
+# to SSH, and on a new Mac the SSH key is written after these are fetched.
 
 [".oh-my-zsh/custom/plugins/fzf-tab"]
-    type = "git-repo"
-    url = "https://github.com/Aloxaf/fzf-tab.git"
+    type = "archive"
+    url = "https://github.com/Aloxaf/fzf-tab/archive/master.tar.gz"
+    exact = true
+    stripComponents = 1
     refreshPeriod = "168h"
 
 [".oh-my-zsh/custom/plugins/zsh-autosuggestions"]
-    type = "git-repo"
-    url = "https://github.com/zsh-users/zsh-autosuggestions.git"
+    type = "archive"
+    url = "https://github.com/zsh-users/zsh-autosuggestions/archive/master.tar.gz"
+    exact = true
+    stripComponents = 1
     refreshPeriod = "168h"
